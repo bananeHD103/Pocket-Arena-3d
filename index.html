@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mein 3D Spiel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      background: #0f1220;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      text-align: center;
+      background: #1b1f3b;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎮 Mein Browser‑Game</h1>
+    <p>Das Spiel läuft jetzt über GitHub Pages.</p>
+    <button onclick="startGame()">Spiel starten</button>
+  </div>
+
+  <script>
+    function startGame() {
+      alert("Hier kommt dein 3D‑Game rein (Unity WebGL oder Three.js)");
+    }
+  </script>
+</body>
+</html>
